@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Foldline · Kite 17 proof desk</title>
+  <link rel="stylesheet" href="./proof.css">
+  <script src="./geometry.js" defer></script>
+  <script src="./tickets.js" defer></script>
+  <script src="./artwork.js" defer></script>
+  <script src="./draw.js" defer></script>
+  <script src="./proof.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><path fill="#2646b8" d="M2 7L37 3L21 36L15 21Z"/><path fill="#ff7855" d="M15 21L37 3L21 36Z"/><path fill="#fff7da" d="M15 21L37 3L19 24Z"/></svg>
+    Foldline
+  </div>
+  <span class="sub" data-t="brand">Packaging proof desk</span>
+  <button id="lang" lang="zh" type="button">中文</button>
+</header>
+<main>
+  <section class="board" aria-labelledby="face">
+    <div class="over"><h2 id="face" data-t="front">Folded front</h2><span>88 × 116 mm</span></div>
+    <div id="drawing"></div>
+    <p class="key"><span><i class="type"></i><span data-t="copy">Kit code</span></span>
+    <span><i class="keep"></i><span data-t="keep">Badge clearance</span></span>
+    <span><i class="edge"></i><span data-t="edges">Edge insets</span></span></p>
+  </section>
+  <section class="desk">
+    <div class="slug">KITE 17 &nbsp; / &nbsp; <span data-t="proof">SLEEVE PROOF</span></div>
+    <h1 data-t="title">Will the code clear the badge?</h1>
+    <p class="intro" data-t="intro">Same drawing, two production methods. Choose the job ticket to test its worst allowed alignment.</p>
+    <div class="switch" role="group" aria-label="Job ID">
+      <button type="button" id="ink" data-id="FL17P" aria-pressed="false"><small>FL17P</small><span data-t="ink">Printed together</span></button>
+      <button type="button" id="seal" data-id="FL17S" aria-pressed="true"><small>FL17S</small><span data-t="seal">Sticker added later</span></button>
+    </div>
+    <div class="report" aria-live="polite" aria-atomic="true">
+      <div class="result"><strong id="margin"></strong><span id="decision"></span></div>
+      <p id="note"></p>
+    </div>
+    <div id="closeup"></div>
+    <div class="slider">
+      <label for="x" data-t="position">Code left edge</label>
+      <output id="xval" for="x"></output>
+    </div>
+    <input type="range" id="x" min="90" max="150" step="1" value="120">
+    <div class="ticks"><span>9 mm</span><span>12 mm</span><span>15 mm</span></div>
+    <label class="bleed"><input type="checkbox" id="short"><span data-t="short">Try 2.5 mm top bleed instead of 2.8 mm</span></label>
+    <div class="actions">
+      <button type="button" id="move">Move left 1.0 mm</button>
+      <button type="button" id="reset" data-t="reset">Reset</button>
+    </div>
+  </section>
+  <details>
+    <summary data-t="trace">Check the arithmetic and source</summary>
+    <div id="calculation"></div>
+    <div id="source"></div>
+    <p data-t="scope">The page uses a local snapshot. Run npm run replay to verify the two query receipts. They document the retrieved sources. The geometry is computed separately.</p>
+    <code id="command"></code>
+  </details>
+  <footer><span data-t="foot">Synthetic job tickets for layout review. Use a physical proof for production.</span><span>Apache-2.0</span></footer>
+</main>
+<noscript>Local JavaScript is required. You can also run the command-line example in README.md.</noscript>
+</body>
+</html>

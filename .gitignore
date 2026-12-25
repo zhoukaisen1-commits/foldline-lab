@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+*.local.json
+coverage/
+proof-local.json
+proof-audit/

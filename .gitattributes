@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.v5 -text
+*.receipt.json -text
+*.png -text
